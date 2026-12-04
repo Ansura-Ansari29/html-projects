@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>Registration Form</title>
+	<style>
+	body{
+		background-size: cover;
+	}
+.maindiv{
+margin-top: 30px; 
+	background:linear-gradient(pink); 
+	width: 50%;
+	height: 700px;
+	font-size: 20px;
+	border-radius: 40px;
+
+}
+.login{
+	color:black;
+    margin-top: 30px;
+}
+
+#username{
+	margin-top: 10px;
+	width: 250px;
+	height: 40px;
+	border-radius: 10px;
+	border: 2px solid #3F5E6F;
+}
+
+#password{
+	margin-top: 20px;
+	width: 250px;
+	height: 40px;
+	border-radius: 15px;
+	border: 2px solid #3F5E6F;
+}
+
+button{
+	margin-top: 20px;
+	width: 50px;
+	height: 30px;
+	border-radius: 10px;
+	border: 2px solid #3F5E6F;
+}
+img{
+	border-radius: 10px;
+}
+	</style>
+</head>
+<body>
+	<center>
+		<div class="maindiv">
+			<h1>Regisration form</h1>
+			<img src="admin.jpg" width="100", height="100">
+			<br>
+	<input type="text" id="username" placeholder="Enter your name">
+	<br>
+	<input type="text" id="password" placeholder="Enter your password">
+    <br>
+    <button onclick="login()">Enter</button>
+    <br>
+    </center>
+</div>
+</body>
+<script>
+	function login()
+	{
+		var username=document.getElementById("username").value;
+		var password=document.getElementById("password").value;
+
+		 var u = "Nidhi";
+		 var p = "141414";
+
+		 if (username == "") {
+		 	alert("Please Enter the Username");
+		 }
+		 else if (password == "") {
+		 	alert("Please Enter the Password");
+		 }
+		 else {
+
+		 	if (username != u) {
+		 		alert("Incorrect Username !");
+		 	}
+		 	else if (password != p) {
+		 		alert("Incorrect Password !");
+		 	}
+		 	else{
+		 		window.location.href = "nature.html";
+		 	}
+		 }
+
+	}
+</script>
+</html>

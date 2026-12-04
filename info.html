@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>Calculator</title>
+	<link
+  href="https://cdnjs.cloudflare.com/ajax/libs/mdb-ui-kit/9.3.0/mdb.min.css"
+  rel="stylesheet"
+/>
+</head>
+<style>
+	body{
+    background-image: url(nature.jpg);
+    height: 100vh;
+}
+
+</style>
+
+<body class="bg-image">
+	<center>
+		<h1 style="
+		color: ghostwhite;"> Calculator</h1>
+		<hr style="
+		color: black;">
+<!-- Button trigger modal -->
+<button type="button" class="btn btn-primary" data-mdb-ripple-init data-mdb-modal-init data-mdb-target="#exampleModal">
+  Launch Calculator
+</button>
+
+<!-- Modal -->
+<div class="modal fade" id="exampleModal" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+  <div class="modal-dialog">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h5 class="modal-title" id="exampleModalLabel">Hello, Ansura !</h5>
+        <button type="button" class="btn-close" data-mdb-ripple-init data-mdb-dismiss="modal" aria-label="Close"></button>
+      </div>
+      <div class="modal-body">
+      <div class="form-outline" data-mdb-input-init>
+  <input type="text" id="form1" class="form-control" />
+  <label class="form-label" for="form1">Enter First Number</label>
+</div>
+<br>
+<div class="form-outline" data-mdb-input-init>
+  <input type="text" id="form2" class="form-control" />
+  <label class="form-label" for="form2">Enter Second Number</label>
+</div>
+<br>
+
+<label id="result"></label>
+
+</div>
+      <div class="modal-footer">
+        <button type="button" class="btn btn-secondary" data-mdb-ripple-init data-mdb-dismiss="modal">Cancel</button>
+        <button type="button" class="btn btn-primary" data-mdb-ripple-init onclick="add()">Add</button>
+        <button type="button" class="btn btn-primary" data-mdb-ripple-init onclick="subtract()">Subtract</button>
+       
+      </div>
+    </div>
+  </div>
+</div>
+</center>
+
+</body>
+
+
+<script
+  type="text/javascript"
+  src="https://cdnjs.cloudflare.com/ajax/libs/mdb-ui-kit/9.3.0/mdb.umd.min.js">
+	
+  
+</script>
+<script>
+	
+    function add()
+    {
+    	var a = parseInt(document.getElementById("form1").value);
+        var b = parseInt(document.getElementById("form2").value);
+    
+    	var plus= a+b;
+    	//alert("Addition :"+plus);
+    	document.getElementById("result").innerHTML= "Result = " + plus;
+    }
+
+function subtract()
+    {
+    	var a = parseInt(document.getElementById("form1").value);
+    var b = parseInt(document.getElementById("form2").value);
+    
+    	var minus= a-b;
+    	//alert("Subtraction :"+minus);
+    	document.getElementById("result").innerHTML= "Result = " + minus;
+    }
+</script>
+
+</html>
